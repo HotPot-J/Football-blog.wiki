@@ -24,5 +24,5 @@
 
 ***
 ## 效果简示：
-![](https://github.com/HotPot-J/Football-blog/blob/master/Screenshot/9Q%4095DLAVCZ%5B3154%7DBO65PU.png)
-![](https://github.com/HotPot-J/Football-blog/blob/master/Screenshot/%40%60I%7D83BE%40TCGO0MMKMT~%7BJS.png)
+![](https://raw.githubusercontent.com/HotPot-J/Football-blog/master/Screenshot/9Q%4095DLAVCZ%5B3154%7DBO65PU.png)
+![](https://raw.githubusercontent.com/HotPot-J/Football-blog/master/Screenshot/%40%60I%7D83BE%40TCGO0MMKMT~%7BJS.png)
