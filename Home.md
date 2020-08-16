@@ -24,7 +24,7 @@
 
 ***
 ## 效果简示：
-### 主页
+### 主页片段
 ![](https://github.com/HotPot-J/Football-blog/blob/master/Screenshot/%40%60I%7D83BE%40TCGO0MMKMT~%7BJS.png)
-### 编辑界面
+### 编辑界面片段
 ![](https://github.com/HotPot-J/Football-blog/blob/master/Screenshot/9Q%4095DLAVCZ%5B3154%7DBO65PU.png)
